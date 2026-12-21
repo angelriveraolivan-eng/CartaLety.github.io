@@ -599,16 +599,10 @@
     <img
       id="hero-bg-img"
       class="hero-bg-img"
-      src="./saves/fondo-carta.webp"
+      src="./fondo-carta.jpg"
       alt=""
       aria-hidden="true"
-      onerror="
-        if (!this.dataset.f1) { this.dataset.f1 = 1; this.src = './saves/fondo-carta.jpg'; }
-        else if (!this.dataset.f2) { this.dataset.f2 = 1; this.src = './saves/image_a69745.webp'; }
-        else if (!this.dataset.f3) { this.dataset.f3 = 1; this.src = './fondo-carta.webp'; }
-        else if (!this.dataset.f4) { this.dataset.f4 = 1; this.src = './fondo-carta.jpg'; }
-        else { this.style.display = 'none'; }
-      "
+      onerror="this.style.display = 'none'"
     />
     <div class="hero-bg-veil"></div>
     <canvas id="petals-canvas"></canvas>
@@ -679,9 +673,8 @@
     </div>
   </main>
 
-  <!-- Audio opcional (si pones musica.mp3 en ./saves/musica.mp3 se reproduce; si no, usa el piano Web Audio) -->
+  <!-- Audio opcional (si no carga musica.mp3, usa el piano Web Audio) -->
   <audio id="bg-music" loop preload="auto">
-    <source src="./saves/musica.mp3" type="audio/mpeg" />
     <source src="./musica.mp3" type="audio/mpeg" />
   </audio>
 
